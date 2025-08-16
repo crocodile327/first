@@ -45,7 +45,7 @@ while True:
     if gameStart:
         keyInput = pygame.key.get_pressed()
         if keyInput[K_LEFT] and stick.left >= 0:
-            stick.left -= 5   # 속도 조금 키워도 좋아요
+            stick.left -= 5 
         elif keyInput[K_RIGHT] and stick.right <= width:
             stick.right += 5
         r1.x += vel[0]
